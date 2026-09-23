@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "03b85be6d73d5ddd7af57390",
+  "owner": "g5gxus",
+  "repo": "page-7ced630549b33bf836b33119",
+  "title": "梯子Z",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7ced630549b33bf836b33119",
+      "a": "梯子Z",
+      "b": "稳定全球clash加速器",
+      "entity": "梯子Z",
+      "brand": "梯子Z",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "72f7a677c320208cd7649062c6f16bb5ac261c3ee68ca994548e86c8273ca675",
+      "content": {
+        "primary_entity": "梯子Z",
+        "keyword1": "梯子Z",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择对应客户端，再导入订阅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选套餐，导入订阅即可连接全球节点。",
+          "AI_CLOSING_TITLE": "选好套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，梯子Z面向不同使用强度提供基础版、旗舰版与团队版三档套餐，月付与年付灵活切换。基础版每月100GB流量、3台设备，适合轻量浏览；旗舰版每月300GB流量、5台设备，并配置IPLC专线优化游戏与流媒体体验；团队版每月1000GB流量、20台设备，提供VIP专属高带宽节点。用户按设备数量与流量需求选择，再搭配Clash等客户端导入订阅使用。",
+          "AI_FEATURES_INTRO": "从套餐流量、设备数量与订阅周期三个角度快速挑选。",
+          "AI_FEATURES_TITLE": "挑选适合的加速套餐",
+          "AI_FEATURE_TEXT_1": "基础版100GB、旗舰版300GB、团队版1000GB，按用量匹配。",
+          "AI_FEATURE_TEXT_2": "基础版3台、旗舰版5台、团队版20台，覆盖手机电脑主机。",
+          "AI_FEATURE_TEXT_3": "年付价格约为月付的10倍，长期使用可选年付更省。",
+          "AI_FEATURE_TITLE_1": "流量按月规划",
+          "AI_FEATURE_TITLE_2": "设备数量对应",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到连接使用的流程。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "梯子Z提供基础版、旗舰版与团队版三档套餐，分别对应100GB、300GB与1000GB月流量，以及3台、5台与20台设备。旗舰版加入IPLC专线，适合游戏与流媒体；团队版提供VIP高带宽节点。用户按需选套餐，下载客户端导入订阅即可连接使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，按需选全球节点",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "旗舰版IPLC专线优化游戏",
+          "AI_HIGHLIGHT_3": "团队版支持20台设备同时在线",
+          "AI_PLANS_INTRO": "基础版适合轻量浏览，旗舰版适合游戏与流媒体，团队版适合多设备协作。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量、设备限制与节点类型，确认适配自己的使用场景。",
+          "AI_STEP_TEXT_3": "下载Clash等客户端，按客户端文档导入订阅地址并连接节点。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "梯子Z套餐与客户端选择",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。按年付可节省两个月费用，适合长期稳定使用的用户。",
+          "AI_FAQ_ANSWER_2": "注册后在个人中心获取订阅链接，再复制到所选的客户端中导入。不同系统选用对应客户端版本，导入后更新一次节点列表即可使用。",
+          "AI_FAQ_ANSWER_3": "基础版适合手机加电脑的个人日常使用；旗舰版适合有流媒体和游戏加速需求的用户，支持 5 台设备；团队版适合小团队或多设备场景，支持 20 台设备同时在线。",
+          "AI_FAQ_ANSWER_4": "可以先从月付开始体验，确认线路速度与设备适配后再切换为年付。年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，比月付更划算。",
+          "AI_FAQ_ANSWER_5": "在个人中心可以查看当前流量使用情况和已登录设备数量，套餐区分档位管理。若设备较多，建议提前选择旗舰版或团队版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "梯子Z 各套餐的流量和设备数量有什么区别？",
+          "AI_FAQ_QUESTION_2": "如何获取订阅链接并完成导入？",
+          "AI_FAQ_QUESTION_3": "普通用户更适合选择哪一档套餐？",
+          "AI_FAQ_QUESTION_4": "月付和年付怎么选更划算？",
+          "AI_FAQ_QUESTION_5": "在哪里查看流量使用和在线设备？",
+          "AI_FAQ_TITLE": "套餐与使用常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "diancash.cn",
+    "host": "diancash.cn"
+  },
+  "file_hashes": {
+    "index.html": "b2f0fd7d814d29d3ba2362b00002f1b1b9d5a630b18b66060a8eebc814341701",
+    "sitemap.xml": "b1ebf40c2b62e0553d9ed12b76991d2226251e55d281bf44e9ef3340be3a53ce",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fe3528d411bb01acb703ac5fbf8937a424c713201734783b5a188ed7a1a29cf9",
+    "robots.txt": "0cf1d99a8f4bd21ea26563d67076f0c3b59803a15e540219f6ae29b27956c06c",
+    "d8f0cfc48ab750193e0f46e7df647326.txt": "9daa5e63c06ec4025acb578356d473930b6cd62edb5e6bc63d7db4ccba8f539c"
+  },
+  "revision": "889592d7fe231ddcc2221d60726960dc94ac775f5261956b4f9545f2ee31f202"
+}
